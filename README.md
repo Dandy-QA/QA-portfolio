@@ -8,13 +8,18 @@
 *   **Что делал:** Провел комплексное тестирование веб-панели для записи и расшифровки встреч (с элементами ИИ) по 19 разделам инструкции пользователя.
 *   **Результат:** Составил чек-лист на **113 проверок**, выявил и задокументировал **38 багов** (включая Blocker и Critical). Подготовил отчет с рекомендациями по UI/UX.
 *   👉 [Посмотреть примеры баг-репортов и рекомендаций](./MeetRec-Testing/README.md)
-
-### 2. Учебный проект: SauceDemo
+  
+### 2. Аудит веб-сайта (Pet-проект)
+*   *Что делал:* Провел технический аудит сайта-портфолио (melkov.su). Проверил безопасность (OAuth, SSL), работу API и отказоустойчивость (DevTools: Network, Offline, 3G).
+*   *Результат:* Составлен чек-лист на 14 проверок, написаны тест-кейсы, найдено 4 бага (включая Critical: проблемы с SSL и API).
+*   👉 [Посмотреть отчет, чек-лист и баг-репорты](./Melkov-Audit/README.md)
+  
+### 3. Учебный проект: SauceDemo
 *   **Что делал:** Функциональное тестирование интернет-магазина. Написание чек-листов, тест-кейсов (включая E2E), поиск багов (UI/UX, логика, безопасность).
 *   **Инструменты:** DevTools, Jira (имитация Записи велись в Notion app), Postman.
 *   👉 [Чек-листы](https://github.com/Dandy-QA/QA-portfolio/tree/ee19a4d37b2d9a1e84481ac68f4861ea8daf1de4/Practice/checklists) | 👉 [Тест-кейсы](https://github.com/Dandy-QA/QA-portfolio/tree/3d0f8f71d1af0206bb12f3591356026ded22e2d1/Practice/test-case) | 👉 [Баг-репорты](https://github.com/Dandy-QA/QA-portfolio/blob/3d0f8f71d1af0206bb12f3591356026ded22e2d1/Practice/bug-report/README.md) | 👉 [HTML-CSS](https://github.com/Dandy-QA/QA-portfolio/blob/3d0f8f71d1af0206bb12f3591356026ded22e2d1/Practice/HTML_CSS/README.md)
 
-### 3. Тестирование API
+### 4. Тестирование API
 *   **Что делал:** Проверка CRUD-операций (GET, POST, PUT, PATCH, DELETE) на тренажере `reqres.in`.
 *   👉 [Коллекция запросов Postman](https://github.com/Dandy-QA/QA-portfolio/blob/3d0f8f71d1af0206bb12f3591356026ded22e2d1/Practice/API/README.md)
 
