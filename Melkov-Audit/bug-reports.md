@@ -52,7 +52,7 @@
 
 **Доказательство:**  
 ![Ошибка API](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/API%20error.png?raw=true)
-![Ошибка API](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/API%20error%202.png.?raw=true)
+![Ошибка API](https://github.com/Dandy-QA/QA-portfolio/blob/3d74a579e5bbfba5bb82c4092dc188103294af63/screenshots/API%20error%202.png?raw=true)
 ---
 
 ### 🐞 BUG-03: Некорректное отображение страницы после выхода из аккаунта (Logout)
