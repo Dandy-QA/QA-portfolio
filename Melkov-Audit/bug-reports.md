@@ -26,7 +26,7 @@
 Все запросы должны проходить без SSL-ошибок (статус 200 OK). Ошибка может блокировать работу фоновых скриптов защиты (капчи/антибота) на некоторых устройствах.
 
 **Доказательство:**  
-![Ошибка SSL](?raw=true)
+![Ошибка SSL](https://github.com/Dandy-QA/QA-portfolio/blob/5b3a2b3db072245703ebe67ceafee554ed766f7d/screenshots/SSL%20sertificate%20error.jpeg?raw=true)
 
 ---
 
