@@ -51,8 +51,8 @@
 Запросы к API должны возвращать `200 OK`, а данные (карточка игры) — корректно отображаться на странице без визуальных ошибок.
 
 **Доказательство:**  
-*(Скриншот консоли с ошибками fetch — в папке screenshots)*
-
+![Ошибка API](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/API%20error.png?raw=true)
+![Ошибка API](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/API%20error%202.png.?raw=true)
 ---
 
 ### 🐞 BUG-03: Некорректное отображение страницы после выхода из аккаунта (Logout)
@@ -76,7 +76,7 @@
 После выхода из профиля интерфейс должен корректно перерисоваться (обновиться) в состояние «гость» без вывода технических ошибок поверх контента.
 
 **Доказательство:**  
-*(Скриншот с ошибкой на карточке игры после логаута — в папке screenshots)*
+![Ошибка Logout](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/Logout%20error.png?raw=true)
 
 ---
 
@@ -103,4 +103,6 @@
 Сайт должен перехватывать ошибки сети и показывать понятные сообщения (например: *«Нет соединения. Проверьте интернет»*). Для долгих загрузок должен быть лоадер (спиннер).
 
 **Доказательство:**  
-*(Скриншоты с динозавриком и зависшими запросами — в папке screenshots)*
+![Ошибка 3G](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/3G%20loading.png?raw=true)
+![Ошибка 3G](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/3G%20loading%202.png?raw=true)
+![Ошибка 3G](https://github.com/Dandy-QA/QA-portfolio/blob/65a3d20e669155335579d32c8885ab56dd177bda/screenshots/3G%20loading%203.png?raw=true)
