@@ -23,6 +23,12 @@
 *   **Что делал:** Проверка CRUD-операций (GET, POST, PUT, PATCH, DELETE) на тренажере `reqres.in`.
 *   👉 [Коллекция запросов Postman](https://github.com/Dandy-QA/QA-portfolio/blob/3d0f8f71d1af0206bb12f3591356026ded22e2d1/Practice/API/README.md)
 
+  ### 5. Автоматизация тестирования (Python + Playwright)
+*   *Что делал:* Написал UI-автотесты для веб-приложения SauceDemo. Автоматизировал ключевые сценарии (логин, каталог, корзина, оформление заказа).
+*   *Результат:* Создана структура проекта с папками ⁠ tests ⁠ и ⁠ bug_hunting ⁠. Написаны тесты-ловушки, которые программно находят баги (например, у пользователя ⁠ problem_user ⁠).
+*   *Стек:* Python, Playwright, Pytest.
+*   👉 [Посмотреть код автотестов](./Automation-Test/README.md)
+
 ## 🛠 Мои навыки и инструменты
 *   **Теория тестирования:** Техники тест-дизайна (граничные значения, классы эквивалентности, попарное), SDLC, жизненный цикл бага.
 *   **Инструменты:** DevTools (Network, Console, Elements), Postman, Git/GitHub, SQL (SELECT, JOIN), HTML/CSS.
