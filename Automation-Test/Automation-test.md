@@ -12,6 +12,12 @@
 *   ⁠ bug_hunting/ ⁠ — Тесты-ловушки, которые специально ищут баги (например, под пользователем ⁠ problem_user ⁠).
 
 ## 🚀 Как запустить
-1.⁠ ⁠Установите зависимости: ⁠ pip install -r requirements.txt ⁠
-2.⁠ ⁠Установите браузеры для Playwright: ⁠ playwright install ⁠
-3.⁠ ⁠Запустите конкретный тест: ⁠ python3 tests/test_login.py ⁠
+
+1.⁠ ⁠Установите зависимости:
+   ⁠ pip install -r requirements.txt ⁠
+
+2.⁠ ⁠Установите браузеры для Playwright:
+   ⁠ playwright install ⁠
+
+3.⁠ ⁠Запустите конкретный тест:
+   ⁠ python3 tests/test_login.py ⁠ ⁠
